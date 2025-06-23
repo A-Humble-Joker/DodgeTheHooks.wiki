@@ -3,23 +3,22 @@ This document describes how the creator, including reference.legal affiliates ("
 # 1. Information We Collect
 ## 1.1. Categories of Personal Information Processed
 Depending on your use of our Services, we may have processed the following categories of personal information in the last twelve months:
-    No information is collected
+* Personal Identifiers: alias, email, IP address, etc. 
+* Geolocation Data; location data derived from IP address or device settings 
 In special cases and with your consent, we may collect additional personal information that is not described in this document.
 
 # 2. How We Collect Information
 ## 2.1. Information You Give Us Directly
 We collect information that you give us directly, such as:
-    • Profile information, such as your full name, alias, email, date of birth, and password 
-    • Information you provide to us while using our Services 
-    • Information you provide when seeking help from us, such as your name, telephone number, and records of the issues you experience 
-    • Billing information, such as your name, payment card number, payment account details, and shipping address 
+* Profile information, such as your full name, alias, email, date of birth, and password 
+* Information you provide to us while using our Services 
+* Information you provide when seeking help from us, such as your name, telephone number, and records of the issues you experience 
 ## 2.2. Information We Collect When You Use Our Services
 We may collect other information automatically when you use our Services, such as:
-    • Information about your device, hardware, and software, such as your IP address, hardware identifiers, mobile device identifiers (like Apple Identifier for Advertising [IDFA], or Android Advertising ID [AAID]), platform type, settings, and component 
-    • Geolocation data derived from your IP or device 
-    • Browser information, including history and interactions with web content 
-    • Device event information such as crash reports, requests, system activity 
-Our Services use cookies and similar technologies to collect your personal information and other information. You can learn more about cookies in the link below. Incorporate <https://reference.legal/v1/sections/privacy/cookies-description/2022-07-12> We currently do not respond to Do Not Track (DNT) signals. You may opt out of certain types of tracking on the web, including certain analytics and tailored advertising by changing the cookie settings in your browser or via our consent tools, as applicable.
+* Information about your device, hardware, and software, such as your IP address, hardware identifiers, mobile device identifiers (like Apple Identifier for Advertising [IDFA], or Android Advertising ID [AAID]), platform type, settings, and component 
+* Geolocation data derived from your IP or device 
+* Device event information such as crash reports, requests, system activity 
+Our Services use cookies and similar technologies to collect your personal information and other information. You can learn more about cookies in the link below. We currently do not respond to Do Not Track (DNT) signals. You may opt out of certain types of tracking on the web, including certain analytics and tailored advertising by changing the cookie settings in your browser or via our consent tools, as applicable.
 ## 2.3. Information Provided to Us by Third Parties
 We may receive information about you from third parties. You will have consented to the transfer of your information either through the third party or through our Services.
 
@@ -27,19 +26,13 @@ We may receive information about you from third parties. You will have consented
 We use your personal information to:
     • Provide, improve, and develop the Services 
     • Provide support for the Services 
-    • Operate our business 
     • Measure the health of the Services, the effectiveness of our advertisements 
     • Detect security incidents 
     • Personalize our communications with you 
     • Other purposes you consent to in special cases 
 We retain the information we collect for as long as necessary to provide the Services, and we may retain that information beyond that period if necessary for legal, operational, or other legitimate reasons.
 We may also de-identify, anonymize, or aggregate the information we collect, or collect it in a way that does not directly identify you. We may use and share such information as necessary for our business purposes and as permitted by applicable law.
-## 3.1. Legal Basis for Processing
-Our legal basis for processing your personal information depends on the type and context around the information we collected and the applicable privacy regulation. We typically rely on at least one of several different legal bases to process your personal information, including:
-    • your consent to process the information 
-    • necessity for the performance of the Services or another agreement with you 
-    • a legal obligation to process your information 
-    • a legitimate interest in processing the information 
+
 
 # 4. Information We Share with Third Parties
 Except as described below, we do not share, sell, or otherwise disclose personal information to third parties.
@@ -63,14 +56,11 @@ For certain Services, we may not allow children under the age of 13 to participa
 * Limit the processing of personal information to allowable purposes only.
 * Not discriminate against a child purely on the choice of not disclosing more personal information than is reasonably necessary.
 
-
 If you are a parent or guardian, you may revoke your consent at any time and exercise your child's rights on their behalf by contacting us. In the case we discover that a child under 13 has provided us with personal information, we immediately delete their information. If you are a parent or guardian and are aware that your child has provided us with personal information without your consent, please contact us immediately.
 
 # 8. Your Rights
 You have certain rights over your personal information. You may exercise the following rights by contacting us directly and making a request. Prior to exercising the rights, we may require you to verify your identity (and in certain cases, the authority to exercise your rights), and we may also charge a small fee to fulfill the request.
-Depending on where you are using our Services, you may be entitled to the rights provided by the California Consumer Privacy Act, or the EU General Data Protection Regulation as described in the links below.
-Incorporate https://reference.legal/v1/sections/privacy/us-ccpa-consumer-privacy-rights-description/2022-07-12.
-Incorporate https://reference.legal/v1/sections/privacy/eu-gdpr-data-subject-rights-description/2022-07-12.
+Depending on where you are using our Services, you may be entitled to the rights provided by the California Consumer Privacy Act, or the EU General Data Protection Regulation.
 
 # 9. Third-Party Services
 Our Services may contain connections to other third-party services. If you visit a third-party website or use a third-party service, you should consult that service's or website's privacy policy as your use would be governed by their practices.
