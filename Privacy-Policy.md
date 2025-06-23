@@ -13,14 +13,14 @@ We collect information that you give us directly, such as:
     • Information you provide to us while using our Services 
     • Information you provide when seeking help from us, such as your name, telephone number, and records of the issues you experience 
     • Billing information, such as your name, payment card number, payment account details, and shipping address 
-2.2. Information We Collect When You Use Our Services
+## 2.2. Information We Collect When You Use Our Services
 We may collect other information automatically when you use our Services, such as:
     • Information about your device, hardware, and software, such as your IP address, hardware identifiers, mobile device identifiers (like Apple Identifier for Advertising [IDFA], or Android Advertising ID [AAID]), platform type, settings, and component 
     • Geolocation data derived from your IP or device 
     • Browser information, including history and interactions with web content 
     • Device event information such as crash reports, requests, system activity 
 Our Services use cookies and similar technologies to collect your personal information and other information. You can learn more about cookies in the link below. Incorporate <https://reference.legal/v1/sections/privacy/cookies-description/2022-07-12> We currently do not respond to Do Not Track (DNT) signals. You may opt out of certain types of tracking on the web, including certain analytics and tailored advertising by changing the cookie settings in your browser or via our consent tools, as applicable.
-2.3. Information Provided to Us by Third Parties
+## 2.3. Information Provided to Us by Third Parties
 We may receive information about you from third parties. You will have consented to the transfer of your information either through the third party or through our Services.
 
 # 3. How We Use Your Information
@@ -34,7 +34,7 @@ We use your personal information to:
     • Other purposes you consent to in special cases 
 We retain the information we collect for as long as necessary to provide the Services, and we may retain that information beyond that period if necessary for legal, operational, or other legitimate reasons.
 We may also de-identify, anonymize, or aggregate the information we collect, or collect it in a way that does not directly identify you. We may use and share such information as necessary for our business purposes and as permitted by applicable law.
-3.1. Legal Basis for Processing
+## 3.1. Legal Basis for Processing
 Our legal basis for processing your personal information depends on the type and context around the information we collected and the applicable privacy regulation. We typically rely on at least one of several different legal bases to process your personal information, including:
     • your consent to process the information 
     • necessity for the performance of the Services or another agreement with you 
